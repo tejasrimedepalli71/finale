@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quote Flash</title>
+<style>body{display:flex;flex-direction:column;align-items:center;justify-content:center;
+height:100vh;font-family:sans-serif;background:#f0f9ff;margin:0}
+#box{max-width:400px;padding:20px;border-radius:12px;background:#fff;box-shadow:0 6px 20px rgba(0,0,0,.1);text-align:center}
+button{margin-top:15px;padding:10px 14px;border:0;border-radius:8px;background:#2563eb;color:#fff;cursor:pointer}
+</style>
+</head>
+<body>
+<div id="box"><p id="q">Click below to get inspired ✨</p><button id="btn">New Quote</button></div>
+<script>
+const quotes=[
+ "Dream big, start small, act now.",
+ "Believe you can and you're halfway there.",
+ "Stay positive, work hard, make it happen.",
+ "Every day is a second chance.",
+ "Turn your wounds into wisdom."
+];
+const q=document.getElementById('q');document.getElementById('btn').onclick=()=>{
+ q.textContent=quotes[Math.floor(Math.random()*quotes.length)];
+};
+</script>
+</body>
+</html>
